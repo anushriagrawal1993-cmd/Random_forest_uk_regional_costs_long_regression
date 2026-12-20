@@ -1,20 +1,20 @@
 # Random_forest_uk_regional_costs_long_regression
 
-Machine Learning Assignment: 
+# Machine Learning Assignment: 
 UK Home Improvement Cost Prediction Using Random Forest Regression
 
-Problem Statement: 
+# Problem Statement: 
 Predicting Home Improvement Costs Using Random Forest Algorithm
 In this assignment, you will build a Machine Learning model using the Random Forest Regression Algorithm to predict the typical cost of home improvement jobs in the United Kingdom based on job characteristics and regional information.
 You are provided with the UK Home Improvement Cost Data 2026 (Costwise) dataset, containing information about different home improvement jobs, geographical regions, regional cost multipliers, and estimated project costs.
 Your objective is to understand the dataset, perform exploratory data analysis, preprocess the data, build a Random Forest Regression model, evaluate its performance, and use the trained model to predict the estimated cost of a new home improvement job.
 
-Business Scenario:
+# Business Scenario:
 Imagine you are working for a UK-based home improvement marketplace. Customers want to understand how much different renovation and maintenance activities might cost depending on the type of job and their geographical location.
 The company wants to develop an intelligent cost estimation system that predicts the typical project cost using historical cost information, job descriptions, and regional factors.
 Your task is to build the first version of this cost prediction model using the Random Forest Regression Algorithm.
 
-Dataset Description
+# Dataset Description
 The dataset contains information about UK home improvement jobs and their estimated costs.
 The following columns are included:
 Column	Description
@@ -27,7 +27,7 @@ typical_gbp	Typical or average estimated cost of the home improvement job in GBP
 up_to_gbp	Maximum estimated cost of the home improvement job in GBP (£).
 unit	Unit of measurement used for the estimated cost (e.g., per m², per project, per window, per job).
 
-Assignment Objectives
+# Assignment Objectives
 By completing this assignment, you should be able to:
 1.Understand a real-world dataset and identify its features.
 2.Perform data exploration and statistical analysis.
@@ -42,7 +42,7 @@ By completing this assignment, you should be able to:
 11.Evaluate model performance using regression metrics.
 12.Predict the typical cost of a completely new home improvement job.
 
-New Data Point for Prediction
+# New Data Point for Prediction
 After training and evaluating your model, use it to predict the typical cost of the following home improvement job.
 Feature	Input Value
 slug	kitchen-renovation-cost
@@ -55,7 +55,7 @@ unit	for the room
 Students must pass this new data point to their trained model and display the predicted typical home improvement cost in GBP (£).
 Explain why the model predicts this particular cost and which features have the greatest influence on its prediction.
 
-Final Deliverables
+# Final Deliverables
 Every student must submit:
 1.A Jupyter Notebook (.ipynb) containing the complete Python implementation.
 2.All code cells must be executed and their outputs visible.
